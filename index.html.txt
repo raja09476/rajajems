@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Raja Jems</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+        }
+
+        header {
+            background: black;
+            color: gold;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav {
+            background: #111;
+            padding: 10px;
+            text-align: center;
+        }
+
+        nav a {
+            color: gold;
+            margin: 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .hero {
+            background: url('https://via.placeholder.com/1200x400') no-repeat center;
+            background-size: cover;
+            color: white;
+            text-align: center;
+            padding: 100px 20px;
+        }
+
+        .hero h1 {
+            font-size: 45px;
+        }
+
+        .btn {
+            background: gold;
+            color: black;
+            padding: 10px 20px;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+        }
+
+        section {
+            padding: 40px;
+            text-align: center;
+        }
+
+        .products {
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+        }
+
+        .box {
+            width: 30%;
+            margin: 10px;
+            padding: 20px;
+            background: #f4f4f4;
+            border-radius: 10px;
+        }
+
+        footer {
+            background: black;
+            color: gold;
+            padding: 15px;
+            text-align: center;
+        }
+
+        .whatsapp {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background: #25D366;
+            color: white;
+            padding: 15px;
+            border-radius: 50%;
+            text-decoration: none;
+            font-size: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Raja Jems 💎</h1>
+    <p>Premium Jewellery & Gemstones</p>
+</header>
+
+<nav>
+    <a href="#">Home</a>
+    <a href="#">Products</a>
+    <a href="#">Contact</a>
+</nav>
+
+<div class="hero">
+    <h1>Shine With Elegance</h1>
+    <p>Authentic Gems from Jaipur</p>
+    <a href="#contact" class="btn">Contact Now</a>
+</div>
+
+<section>
+    <h2>Our Products</h2>
+    <div class="products">
+
+        <div class="box">
+            <h3>Gold Jewellery</h3>
+            <p>Elegant handcrafted gold designs</p>
+        </div>
+
+        <div class="box">
+            <h3>Diamond Collection</h3>
+            <p>Premium certified diamonds</p>
+        </div>
+
+        <div class="box">
+            <h3>Gemstones</h3>
+            <p>Original Jaipur gemstones</p>
+        </div>
+
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contact Us</h2>
+    <p>📍 Johri Bazar, Gheewalo Ka Rasta, Jaipur, Rajasthan</p>
+    <p>📞 +91 XXXXX XXXXX</p>
+    <p>📧 rajagems@email.com</p>
+
+    <br>
+    <a class="btn" href="https://www.google.com/maps/search/?api=1&query=Johri+Bazar+Jaipur" target="_blank">
+        View on Google Maps
+    </a>
+</section>
+
+<footer>
+    <p>© 2026 Raja Jems. All Rights Reserved.</p>
+</footer>
+
+<!-- WhatsApp Button -->
+<a class="whatsapp" href="https://wa.me/+91-9887467304" target="_blank">💬</a>
+
+</body>
+</html>
